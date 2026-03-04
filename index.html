@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Input Types Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h2>Complete Signup Form</h2>
+
+      <form>
+        <div class="form-group">
+          <label>Text</label>
+          <input type="text" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" required />
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" minlength="6" required />
+        </div>
+
+        <div class="form-group">
+          <label>Number</label>
+          <input type="number" min="1" max="100" />
+        </div>
+
+        <div class="form-group">
+          <label>Telephone</label>
+          <input type="tel" pattern="[0-9]{10}" />
+        </div>
+
+        <div class="form-group">
+          <label>URL</label>
+          <input type="url" />
+        </div>
+
+        <div class="form-group">
+          <label>Search</label>
+          <input type="search" />
+        </div>
+
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" />
+        </div>
+
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time" />
+        </div>
+
+        <div class="form-group">
+          <label>Datetime Local</label>
+          <input type="datetime-local" />
+        </div>
+
+        <div class="form-group">
+          <label>Month</label>
+          <input type="month" />
+        </div>
+
+        <div class="form-group">
+          <label>Week</label>
+          <input type="week" />
+        </div>
+
+        <div class="form-group">
+          <label>Color</label>
+          <input type="color" />
+        </div>
+
+        <div class="form-group">
+          <label>Range</label>
+          <input type="range" min="0" max="100" />
+        </div>
+
+        <div class="form-group">
+          <label>File Upload</label>
+          <input type="file" />
+        </div>
+
+        <div class="form-group">
+          <label>Hidden</label>
+          <input type="hidden" value="12345" />
+        </div>
+
+        <div class="form-group">
+          <label>Radio</label>
+          <div class="inline-group">
+            <label><input type="radio" name="gender" /> Male</label>
+            <label><input type="radio" name="gender" /> Female</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Checkbox</label>
+          <div class="inline-group">
+            <label><input type="checkbox" /> HTML</label>
+            <label><input type="checkbox" /> CSS</label>
+            <label><input type="checkbox" /> JS</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Select</label>
+          <select>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Textarea</label>
+          <textarea rows="3"></textarea>
+        </div>
+
+        <div class="button-group">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
